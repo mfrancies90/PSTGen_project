@@ -1,0 +1,28 @@
+# Core
+torch>=2.0.0,<3.0.0
+transformers>=4.35.0,<5.0.0
+tokenizers>=0.15.0
+datasets>=2.14.0
+
+# Scientific computing
+numpy>=1.24.0,<3.0.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Arabic NLP (optional but useful)
+arabert>=1.0.1
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# For data augmentation (Phase 1)
+# googletrans is flaky; we use EDA (no API) as primary augmentation.
+
+# Development only
+pytest>=7.4.0

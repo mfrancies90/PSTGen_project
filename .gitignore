@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Environment
+venv/
+.venv/
+.env
+
+# Data (regenerable, large, private)
+data/raw/
+data/processed/
+data/synthetic/
+
+# Checkpoints (huge, regenerable)
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Results (keep figure outputs in git only after review)
+results/*.json
+results/**/*.png
+results/**/*.pdf
+!results/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
