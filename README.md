@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PST-Gen: Privacy-Preserving Synthetic Timeline Generation for Arabic Cross-Domain Cascade Detection
 
 Clean, reproducible reimplementation of the PST-Gen framework and BiLSTM-based cascade detection models for Arabic health-education timeline analysis.
@@ -77,3 +78,6 @@ python scripts/08_eval_mentalqa.py --checkpoint checkpoints/bilstm/best.pt
 ## Citation
 
 (To be added when paper is published.)
+=======
+# PSTGen_project
+>>>>>>> 19a532a430cd376a523a605d15a478472b0f64e2
